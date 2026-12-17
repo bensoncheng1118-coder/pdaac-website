@@ -13,5 +13,8 @@ window.PDAAC_CONFIG = {
 
   FILE: 'PDAAC-Offline-Setup-2.1.0.exe',   // Release 裡安裝檔的檔名
   VERSION: '2.1.0',
-  SIZE: '約 87 MB'
+  SIZE: '約 87 MB',
+
+  APK_FILE: 'PDAAC-Android-2.1.0.apk',      // Release 裡安卓安裝檔的檔名
+  APK_SIZE: '約 14 MB'
 };

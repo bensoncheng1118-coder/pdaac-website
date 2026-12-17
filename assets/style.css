@@ -160,3 +160,21 @@ details p { padding: 0 22px 18px; margin: 0; color: var(--ink-2); }
 .footer p { margin: 0; font-size: 16px; }
 .small-brand { font-size: 17px; font-weight: 700; }
 .small-brand img { border-radius: 7px; }
+
+/* ---------- mobile / tablet ---------- */
+.mobile { margin-top: 48px; scroll-margin-top: 84px; }
+.mobile > h2 { margin-bottom: 6px; }
+.mobile .section-lead { color: #fff; opacity: .92; }
+.mobile-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; margin-top: 22px; }
+@media (max-width: 860px) { .mobile-grid { grid-template-columns: 1fr; } }
+.m-card { background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; }
+.m-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+.m-head h3 { margin: 0; font-size: 24px; }
+.m-meta { margin: 2px 0 0; opacity: .9; }
+.m-logo { width: 52px; height: 52px; flex: none; padding: 10px; border-radius: 14px; background: rgba(255,255,255,.16); fill: none; stroke: #fff; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.m-btn { width: 100%; }
+.m-steps { margin: 18px 0 12px; padding-left: 1.3em; }
+.m-steps li { margin-bottom: 6px; }
+.m-card .small { margin-top: auto; }
+.m-card a:not(.btn) { color: #fff; font-weight: 700; }
+.m-card .muted { color: #fff; opacity: .85; }

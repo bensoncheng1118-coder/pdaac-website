@@ -32,5 +32,14 @@
     el.textContent = '版本 ' + C.VERSION + ' · ' + C.SIZE + ' · Windows 10 / 11（64 位元）';
   });
   document.querySelectorAll('.js-file').forEach(function (el) { el.textContent = C.FILE; });
+  document.querySelectorAll('.js-apk').forEach(function (a) {
+    if (configured && C.APK_FILE) {
+      a.href = repo + '/releases/latest/download/' + encodeURIComponent(C.APK_FILE);
+      a.setAttribute('download', '');
+    }
+  });
+  document.querySelectorAll('.js-apk-meta').forEach(function (el) {
+    el.textContent = 'Android 8 以上 · 版本 ' + C.VERSION + (C.APK_SIZE ? ' · ' + C.APK_SIZE : '');
+  });
   document.querySelectorAll('.js-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
 })();
